@@ -1,4 +1,4 @@
-> Sistema descontinuado em 2026; as funções foram absorvidas pelo Trajeto.
+> Sistema descontinuado em agosto de 2026. O [Trajeto](https://github.com/ArturGabriel153/Trajeto-Showcase) assumiu as despesas de viagem, com o histórico preservado. Esta vitrine fica como registro da primeira geração.
 
 <div align="center">
 
@@ -36,7 +36,7 @@ Viagem como entidade central — orçamento em tempo real, gastos por categoria,
 | **Contexto** | Diretoria da Comercial Maranguape — uso coletivo |
 | **Usuários** | 5 (diretoria) |
 | **Substitui** | Recibos em papel + planilhas avulsas |
-| **Status** | Em produção há mais de 1 mês |
+| **Status** | Descontinuado em agosto de 2026, substituído pelo Trajeto |
 
 ---
 
